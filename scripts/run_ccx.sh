@@ -1,17 +1,26 @@
 #!/usr/bin/env bash
-set -e
+set -euo pipefail
 
-if [ $# -ne 1 ]; then
+IMAGE="${CCX_IMAGE:-ale10tech/calculix-core:ccx2.23-spoolesmt-ubuntu24.04}"
+THREADS="${OMP_NUM_THREADS:-1}"
+
+if [ "$#" -ne 1 ]; then
     echo "Usage: run_ccx.sh <jobname_without_inp>"
-    echo "Example: run_ccx.sh cantilever"
     exit 1
 fi
 
-JOBNAME="$1"
+JOBNAME="${1%.inp}"
 
-docker run --rm -it \
+if [ ! -f "${JOBNAME}.inp" ]; then
+    echo "ERROR: ${JOBNAME}.inp not found"
+    exit 2
+fi
+
+exec docker run --rm \
     --user "$(id -u):$(id -g)" \
+    -e OMP_NUM_THREADS="$THREADS" \
     -v "$PWD:/work" \
     -w /work \
-    calculix-core:ubuntu24.04 \
-    ccx "$JOBNAME"
+    --entrypoint ccx \
+    "$IMAGE" \
+    -i "$JOBNAME"

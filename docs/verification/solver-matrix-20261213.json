@@ -1,0 +1,705 @@
+{
+  "logical_cpus": 8,
+  "qa_commit": "cb760c206e346eff12161a2268b134ef9d48a4ef",
+  "results": [
+    {
+      "solver": "calculix",
+      "threads": 1,
+      "ranks": 1,
+      "directory": "/home/aleks/fem-runs/verification/matrix-h8738juj/calculix-t1-p1",
+      "execution": "PASS",
+      "numeric": "PASS",
+      "postprocessing": "NOT_RUN",
+      "values": {
+        "ux_mm": 0.0004761905,
+        "sxx_mpa": 100.0,
+        "reaction_x_n": -100.0
+      },
+      "parallel_evidence": [
+        "Using up to 1 cpu(s) for setting up the structure of the matrix.",
+        "Using up to 1 cpu(s) for the stress calculation.",
+        "Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.",
+        "Using up to 1 cpu(s) for spooles.",
+        "Using up to 1 cpu(s) for the stress calculation."
+      ],
+      "parallel_request_reported": true,
+      "status": "PASS_NUMERIC"
+    },
+    {
+      "solver": "calculix",
+      "threads": 2,
+      "ranks": 1,
+      "directory": "/home/aleks/fem-runs/verification/matrix-h8738juj/calculix-t2-p1",
+      "execution": "PASS",
+      "numeric": "PASS",
+      "postprocessing": "NOT_RUN",
+      "values": {
+        "ux_mm": 0.0004761905,
+        "sxx_mpa": 100.0,
+        "reaction_x_n": -100.0
+      },
+      "parallel_evidence": [
+        "Using up to 2 cpu(s) for setting up the structure of the matrix.",
+        "Using up to 1 cpu(s) for the stress calculation.",
+        "Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.",
+        "Using up to 2 cpu(s) for spooles.",
+        "Using up to 1 cpu(s) for the stress calculation."
+      ],
+      "parallel_request_reported": true,
+      "status": "PASS_NUMERIC"
+    },
+    {
+      "solver": "calculix",
+      "threads": 4,
+      "ranks": 1,
+      "directory": "/home/aleks/fem-runs/verification/matrix-h8738juj/calculix-t4-p1",
+      "execution": "PASS",
+      "numeric": "PASS",
+      "postprocessing": "NOT_RUN",
+      "values": {
+        "ux_mm": 0.0004761905,
+        "sxx_mpa": 100.0,
+        "reaction_x_n": -100.0
+      },
+      "parallel_evidence": [
+        "Using up to 4 cpu(s) for setting up the structure of the matrix.",
+        "Using up to 1 cpu(s) for the stress calculation.",
+        "Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.",
+        "Using up to 4 cpu(s) for spooles.",
+        "Using up to 1 cpu(s) for the stress calculation."
+      ],
+      "parallel_request_reported": true,
+      "status": "PASS_NUMERIC"
+    },
+    {
+      "solver": "calculix",
+      "threads": 8,
+      "ranks": 1,
+      "directory": "/home/aleks/fem-runs/verification/matrix-h8738juj/calculix-t8-p1",
+      "execution": "PASS",
+      "numeric": "PASS",
+      "postprocessing": "NOT_RUN",
+      "values": {
+        "ux_mm": 0.0004761905,
+        "sxx_mpa": 100.0,
+        "reaction_x_n": -100.0
+      },
+      "parallel_evidence": [
+        "Using up to 8 cpu(s) for setting up the structure of the matrix.",
+        "Using up to 1 cpu(s) for the stress calculation.",
+        "Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.",
+        "Using up to 8 cpu(s) for spooles.",
+        "Using up to 1 cpu(s) for the stress calculation."
+      ],
+      "parallel_request_reported": true,
+      "status": "PASS_NUMERIC"
+    },
+    {
+      "solver": "openradioss",
+      "threads": 1,
+      "ranks": 1,
+      "directory": "/home/aleks/fem-runs/verification/matrix-h8738juj/openradioss-t1-p1",
+      "execution": "PASS",
+      "numeric": "PASS",
+      "postprocessing": "FORMAT_SMOKE_PASS",
+      "values": {
+        "time": 0.01996,
+        "dt": 1.191e-06,
+        "energy_error_pct": -0.0,
+        "internal_energy": 0.004376,
+        "kinetic_translation": 0.00124,
+        "kinetic_rotation": 0.0001197,
+        "external_work": 0.005737,
+        "mass_error": 0.0
+      },
+      "parallel_evidence": [
+        "Threads=1 Ranks=1",
+        ".. STARTER RUNNING ON    1 THREAD",
+        "NUMBER OF HMPP PROCESSES     1",
+        "MAXIMUM MEMORY PER PROCESSOR...............:       37 MB",
+        "MINIMUM MEMORY PER PROCESSOR...............:       37 MB",
+        "AVERAGE MEMORY PER PROCESSOR...............:       37 MB"
+      ],
+      "parallel_request_reported": "REVIEW_LOG",
+      "converter": {
+        "vtk_files": 3,
+        "csv": "TWISBEAMT01.csv",
+        "check": "VTK header and CSV header/numeric row only"
+      },
+      "status": "PASS_NUMERIC"
+    },
+    {
+      "solver": "openradioss",
+      "threads": 2,
+      "ranks": 1,
+      "directory": "/home/aleks/fem-runs/verification/matrix-h8738juj/openradioss-t2-p1",
+      "execution": "PASS",
+      "numeric": "PASS",
+      "postprocessing": "NOT_RUN",
+      "values": {
+        "time": 0.01996,
+        "dt": 1.191e-06,
+        "energy_error_pct": -0.0,
+        "internal_energy": 0.004376,
+        "kinetic_translation": 0.00124,
+        "kinetic_rotation": 0.0001197,
+        "external_work": 0.005737,
+        "mass_error": 0.0
+      },
+      "parallel_evidence": [
+        "Threads=2 Ranks=1",
+        ".. STARTER RUNNING ON    2 THREADS",
+        "NUMBER OF HMPP PROCESSES     2",
+        "MAXIMUM MEMORY PER PROCESSOR...............:       37 MB",
+        "MINIMUM MEMORY PER PROCESSOR...............:       37 MB",
+        "AVERAGE MEMORY PER PROCESSOR...............:       37 MB"
+      ],
+      "parallel_request_reported": "REVIEW_LOG",
+      "status": "PASS_NUMERIC"
+    },
+    {
+      "solver": "openradioss",
+      "threads": 4,
+      "ranks": 1,
+      "directory": "/home/aleks/fem-runs/verification/matrix-h8738juj/openradioss-t4-p1",
+      "execution": "PASS",
+      "numeric": "PASS",
+      "postprocessing": "NOT_RUN",
+      "values": {
+        "time": 0.01996,
+        "dt": 1.191e-06,
+        "energy_error_pct": -0.0,
+        "internal_energy": 0.004376,
+        "kinetic_translation": 0.00124,
+        "kinetic_rotation": 0.0001197,
+        "external_work": 0.005737,
+        "mass_error": 0.0
+      },
+      "parallel_evidence": [
+        "Threads=4 Ranks=1",
+        ".. STARTER RUNNING ON    4 THREADS",
+        "NUMBER OF HMPP PROCESSES     4",
+        "MAXIMUM MEMORY PER PROCESSOR...............:       44 MB",
+        "MINIMUM MEMORY PER PROCESSOR...............:       44 MB",
+        "AVERAGE MEMORY PER PROCESSOR...............:       44 MB"
+      ],
+      "parallel_request_reported": "REVIEW_LOG",
+      "status": "PASS_NUMERIC"
+    },
+    {
+      "solver": "openradioss",
+      "threads": 8,
+      "ranks": 1,
+      "directory": "/home/aleks/fem-runs/verification/matrix-h8738juj/openradioss-t8-p1",
+      "execution": "PASS",
+      "numeric": "PASS",
+      "postprocessing": "NOT_RUN",
+      "values": {
+        "time": 0.01996,
+        "dt": 1.191e-06,
+        "energy_error_pct": -0.0,
+        "internal_energy": 0.004376,
+        "kinetic_translation": 0.00124,
+        "kinetic_rotation": 0.0001197,
+        "external_work": 0.005737,
+        "mass_error": 0.0
+      },
+      "parallel_evidence": [
+        "Threads=8 Ranks=1",
+        ".. STARTER RUNNING ON    8 THREADS",
+        "NUMBER OF HMPP PROCESSES     8",
+        "MAXIMUM MEMORY PER PROCESSOR...............:       67 MB",
+        "MINIMUM MEMORY PER PROCESSOR...............:       67 MB",
+        "AVERAGE MEMORY PER PROCESSOR...............:       67 MB"
+      ],
+      "parallel_request_reported": "REVIEW_LOG",
+      "status": "PASS_NUMERIC"
+    },
+    {
+      "solver": "openradioss",
+      "threads": 1,
+      "ranks": 2,
+      "directory": "/home/aleks/fem-runs/verification/matrix-h8738juj/openradioss-t1-p2",
+      "execution": "PASS",
+      "numeric": "PASS",
+      "postprocessing": "NOT_RUN",
+      "values": {
+        "time": 0.01996,
+        "dt": 1.191e-06,
+        "energy_error_pct": -0.0,
+        "internal_energy": 0.004376,
+        "kinetic_translation": 0.00124,
+        "kinetic_rotation": 0.0001197,
+        "external_work": 0.005737,
+        "mass_error": 0.0
+      },
+      "parallel_evidence": [
+        "Threads=1 Ranks=2",
+        ".. STARTER RUNNING ON    1 THREAD",
+        "NUMBER OF HMPP PROCESSES     2",
+        "** SPMD COM. TIME **",
+        "MAXIMUM MEMORY PER PROCESSOR...............:       58 MB",
+        "MINIMUM MEMORY PER PROCESSOR...............:       58 MB",
+        "AVERAGE MEMORY PER PROCESSOR...............:       58 MB"
+      ],
+      "parallel_request_reported": "REVIEW_LOG",
+      "status": "PASS_NUMERIC"
+    },
+    {
+      "solver": "openradioss",
+      "threads": 1,
+      "ranks": 4,
+      "directory": "/home/aleks/fem-runs/verification/matrix-h8738juj/openradioss-t1-p4",
+      "execution": "PASS",
+      "numeric": "PASS",
+      "postprocessing": "NOT_RUN",
+      "values": {
+        "time": 0.01996,
+        "dt": 1.191e-06,
+        "energy_error_pct": -0.0,
+        "internal_energy": 0.004376,
+        "kinetic_translation": 0.00124,
+        "kinetic_rotation": 0.0001197,
+        "external_work": 0.005737,
+        "mass_error": 0.0
+      },
+      "parallel_evidence": [
+        "Threads=1 Ranks=4",
+        ".. STARTER RUNNING ON    1 THREAD",
+        "NUMBER OF HMPP PROCESSES     4",
+        "** SPMD COM. TIME **",
+        "MAXIMUM MEMORY PER PROCESSOR...............:       58 MB",
+        "MINIMUM MEMORY PER PROCESSOR...............:       57 MB",
+        "AVERAGE MEMORY PER PROCESSOR...............:       57 MB"
+      ],
+      "parallel_request_reported": "REVIEW_LOG",
+      "status": "PASS_NUMERIC"
+    },
+    {
+      "solver": "openradioss",
+      "threads": 1,
+      "ranks": 8,
+      "directory": "/home/aleks/fem-runs/verification/matrix-h8738juj/openradioss-t1-p8",
+      "execution": "PASS",
+      "numeric": "PASS",
+      "postprocessing": "NOT_RUN",
+      "values": {
+        "time": 0.01996,
+        "dt": 1.191e-06,
+        "energy_error_pct": -0.0,
+        "internal_energy": 0.004376,
+        "kinetic_translation": 0.00124,
+        "kinetic_rotation": 0.0001197,
+        "external_work": 0.005737,
+        "mass_error": 0.0
+      },
+      "parallel_evidence": [
+        "Threads=1 Ranks=8",
+        ".. STARTER RUNNING ON    1 THREAD",
+        "NUMBER OF HMPP PROCESSES     8",
+        "** SPMD COM. TIME **",
+        "MAXIMUM MEMORY PER PROCESSOR...............:       58 MB",
+        "MINIMUM MEMORY PER PROCESSOR...............:       58 MB",
+        "AVERAGE MEMORY PER PROCESSOR...............:       58 MB"
+      ],
+      "parallel_request_reported": "REVIEW_LOG",
+      "status": "PASS_NUMERIC"
+    },
+    {
+      "solver": "openradioss",
+      "threads": 2,
+      "ranks": 2,
+      "directory": "/home/aleks/fem-runs/verification/matrix-h8738juj/openradioss-t2-p2",
+      "execution": "PASS",
+      "numeric": "PASS",
+      "postprocessing": "NOT_RUN",
+      "values": {
+        "time": 0.01996,
+        "dt": 1.191e-06,
+        "energy_error_pct": -0.0,
+        "internal_energy": 0.004376,
+        "kinetic_translation": 0.00124,
+        "kinetic_rotation": 0.0001197,
+        "external_work": 0.005737,
+        "mass_error": 0.0
+      },
+      "parallel_evidence": [
+        "Threads=2 Ranks=2",
+        ".. STARTER RUNNING ON    2 THREADS",
+        "NUMBER OF HMPP PROCESSES     4",
+        "** SPMD COM. TIME **",
+        "MAXIMUM MEMORY PER PROCESSOR...............:       58 MB",
+        "MINIMUM MEMORY PER PROCESSOR...............:       58 MB",
+        "AVERAGE MEMORY PER PROCESSOR...............:       58 MB"
+      ],
+      "parallel_request_reported": "REVIEW_LOG",
+      "status": "PASS_NUMERIC"
+    },
+    {
+      "solver": "openradioss",
+      "threads": 2,
+      "ranks": 4,
+      "directory": "/home/aleks/fem-runs/verification/matrix-h8738juj/openradioss-t2-p4",
+      "execution": "PASS",
+      "numeric": "PASS",
+      "postprocessing": "NOT_RUN",
+      "values": {
+        "time": 0.01996,
+        "dt": 1.191e-06,
+        "energy_error_pct": -0.0,
+        "internal_energy": 0.004376,
+        "kinetic_translation": 0.00124,
+        "kinetic_rotation": 0.0001197,
+        "external_work": 0.005737,
+        "mass_error": 0.0
+      },
+      "parallel_evidence": [
+        "Threads=2 Ranks=4",
+        ".. STARTER RUNNING ON    2 THREADS",
+        "NUMBER OF HMPP PROCESSES     8",
+        "** SPMD COM. TIME **",
+        "MAXIMUM MEMORY PER PROCESSOR...............:       58 MB",
+        "MINIMUM MEMORY PER PROCESSOR...............:       58 MB",
+        "AVERAGE MEMORY PER PROCESSOR...............:       58 MB"
+      ],
+      "parallel_request_reported": "REVIEW_LOG",
+      "status": "PASS_NUMERIC"
+    },
+    {
+      "solver": "openradioss",
+      "threads": 4,
+      "ranks": 2,
+      "directory": "/home/aleks/fem-runs/verification/matrix-h8738juj/openradioss-t4-p2",
+      "execution": "PASS",
+      "numeric": "PASS",
+      "postprocessing": "NOT_RUN",
+      "values": {
+        "time": 0.01996,
+        "dt": 1.191e-06,
+        "energy_error_pct": -0.0,
+        "internal_energy": 0.004376,
+        "kinetic_translation": 0.00124,
+        "kinetic_rotation": 0.0001197,
+        "external_work": 0.005737,
+        "mass_error": 0.0
+      },
+      "parallel_evidence": [
+        "Threads=4 Ranks=2",
+        ".. STARTER RUNNING ON    4 THREADS",
+        "NUMBER OF HMPP PROCESSES     8",
+        "** SPMD COM. TIME **",
+        "MAXIMUM MEMORY PER PROCESSOR...............:       66 MB",
+        "MINIMUM MEMORY PER PROCESSOR...............:       65 MB",
+        "AVERAGE MEMORY PER PROCESSOR...............:       65 MB"
+      ],
+      "parallel_request_reported": "REVIEW_LOG",
+      "status": "PASS_NUMERIC"
+    },
+    {
+      "solver": "opencourant",
+      "threads": 1,
+      "ranks": 1,
+      "directory": "/home/aleks/fem-runs/verification/matrix-h8738juj/opencourant-t1-p1",
+      "execution": "PASS",
+      "numeric": "PASS",
+      "postprocessing": "FORMAT_SMOKE_PASS",
+      "values": {
+        "time": 0.01996,
+        "dt": 1.191e-06,
+        "energy_error_pct": -0.0,
+        "internal_energy": 0.004376,
+        "kinetic_translation": 0.00124,
+        "kinetic_rotation": 0.0001197,
+        "external_work": 0.005737,
+        "mass_error": 0.0
+      },
+      "parallel_evidence": [
+        "Threads=1 Ranks=1",
+        ".. STARTER RUNNING ON    1 THREAD",
+        "NUMBER OF HMPP PROCESSES     1",
+        "MAXIMUM MEMORY PER PROCESSOR...............:       37 MB",
+        "MINIMUM MEMORY PER PROCESSOR...............:       37 MB",
+        "AVERAGE MEMORY PER PROCESSOR...............:       37 MB"
+      ],
+      "parallel_request_reported": "REVIEW_LOG",
+      "converter": {
+        "vtk_files": 3,
+        "csv": "TWISBEAMT01.csv",
+        "check": "VTK header and CSV header/numeric row only"
+      },
+      "status": "PASS_NUMERIC"
+    },
+    {
+      "solver": "opencourant",
+      "threads": 2,
+      "ranks": 1,
+      "directory": "/home/aleks/fem-runs/verification/matrix-h8738juj/opencourant-t2-p1",
+      "execution": "PASS",
+      "numeric": "PASS",
+      "postprocessing": "NOT_RUN",
+      "values": {
+        "time": 0.01996,
+        "dt": 1.191e-06,
+        "energy_error_pct": -0.0,
+        "internal_energy": 0.004376,
+        "kinetic_translation": 0.00124,
+        "kinetic_rotation": 0.0001197,
+        "external_work": 0.005737,
+        "mass_error": 0.0
+      },
+      "parallel_evidence": [
+        "Threads=2 Ranks=1",
+        ".. STARTER RUNNING ON    2 THREADS",
+        "NUMBER OF HMPP PROCESSES     2",
+        "MAXIMUM MEMORY PER PROCESSOR...............:       37 MB",
+        "MINIMUM MEMORY PER PROCESSOR...............:       37 MB",
+        "AVERAGE MEMORY PER PROCESSOR...............:       37 MB"
+      ],
+      "parallel_request_reported": "REVIEW_LOG",
+      "status": "PASS_NUMERIC"
+    },
+    {
+      "solver": "opencourant",
+      "threads": 4,
+      "ranks": 1,
+      "directory": "/home/aleks/fem-runs/verification/matrix-h8738juj/opencourant-t4-p1",
+      "execution": "PASS",
+      "numeric": "PASS",
+      "postprocessing": "NOT_RUN",
+      "values": {
+        "time": 0.01996,
+        "dt": 1.191e-06,
+        "energy_error_pct": -0.0,
+        "internal_energy": 0.004376,
+        "kinetic_translation": 0.00124,
+        "kinetic_rotation": 0.0001197,
+        "external_work": 0.005737,
+        "mass_error": 0.0
+      },
+      "parallel_evidence": [
+        "Threads=4 Ranks=1",
+        ".. STARTER RUNNING ON    4 THREADS",
+        "NUMBER OF HMPP PROCESSES     4",
+        "MAXIMUM MEMORY PER PROCESSOR...............:       44 MB",
+        "MINIMUM MEMORY PER PROCESSOR...............:       44 MB",
+        "AVERAGE MEMORY PER PROCESSOR...............:       44 MB"
+      ],
+      "parallel_request_reported": "REVIEW_LOG",
+      "status": "PASS_NUMERIC"
+    },
+    {
+      "solver": "opencourant",
+      "threads": 8,
+      "ranks": 1,
+      "directory": "/home/aleks/fem-runs/verification/matrix-h8738juj/opencourant-t8-p1",
+      "execution": "PASS",
+      "numeric": "PASS",
+      "postprocessing": "NOT_RUN",
+      "values": {
+        "time": 0.01996,
+        "dt": 1.191e-06,
+        "energy_error_pct": -0.0,
+        "internal_energy": 0.004376,
+        "kinetic_translation": 0.00124,
+        "kinetic_rotation": 0.0001197,
+        "external_work": 0.005737,
+        "mass_error": 0.0
+      },
+      "parallel_evidence": [
+        "Threads=8 Ranks=1",
+        ".. STARTER RUNNING ON    8 THREADS",
+        "NUMBER OF HMPP PROCESSES     8",
+        "MAXIMUM MEMORY PER PROCESSOR...............:       68 MB",
+        "MINIMUM MEMORY PER PROCESSOR...............:       68 MB",
+        "AVERAGE MEMORY PER PROCESSOR...............:       68 MB"
+      ],
+      "parallel_request_reported": "REVIEW_LOG",
+      "status": "PASS_NUMERIC"
+    },
+    {
+      "solver": "opencourant",
+      "threads": 1,
+      "ranks": 2,
+      "directory": "/home/aleks/fem-runs/verification/matrix-h8738juj/opencourant-t1-p2",
+      "execution": "PASS",
+      "numeric": "PASS",
+      "postprocessing": "NOT_RUN",
+      "values": {
+        "time": 0.01996,
+        "dt": 1.191e-06,
+        "energy_error_pct": -0.0,
+        "internal_energy": 0.004376,
+        "kinetic_translation": 0.00124,
+        "kinetic_rotation": 0.0001197,
+        "external_work": 0.005737,
+        "mass_error": 0.0
+      },
+      "parallel_evidence": [
+        "Threads=1 Ranks=2",
+        ".. STARTER RUNNING ON    1 THREAD",
+        "NUMBER OF HMPP PROCESSES     2",
+        "** SPMD COM. TIME **",
+        "MAXIMUM MEMORY PER PROCESSOR...............:       55 MB",
+        "MINIMUM MEMORY PER PROCESSOR...............:       55 MB",
+        "AVERAGE MEMORY PER PROCESSOR...............:       55 MB"
+      ],
+      "parallel_request_reported": "REVIEW_LOG",
+      "status": "PASS_NUMERIC"
+    },
+    {
+      "solver": "opencourant",
+      "threads": 1,
+      "ranks": 4,
+      "directory": "/home/aleks/fem-runs/verification/matrix-h8738juj/opencourant-t1-p4",
+      "execution": "PASS",
+      "numeric": "PASS",
+      "postprocessing": "NOT_RUN",
+      "values": {
+        "time": 0.01996,
+        "dt": 1.191e-06,
+        "energy_error_pct": -0.0,
+        "internal_energy": 0.004376,
+        "kinetic_translation": 0.00124,
+        "kinetic_rotation": 0.0001197,
+        "external_work": 0.005737,
+        "mass_error": 0.0
+      },
+      "parallel_evidence": [
+        "Threads=1 Ranks=4",
+        ".. STARTER RUNNING ON    1 THREAD",
+        "NUMBER OF HMPP PROCESSES     4",
+        "** SPMD COM. TIME **",
+        "MAXIMUM MEMORY PER PROCESSOR...............:       55 MB",
+        "MINIMUM MEMORY PER PROCESSOR...............:       54 MB",
+        "AVERAGE MEMORY PER PROCESSOR...............:       54 MB"
+      ],
+      "parallel_request_reported": "REVIEW_LOG",
+      "status": "PASS_NUMERIC"
+    },
+    {
+      "solver": "opencourant",
+      "threads": 1,
+      "ranks": 8,
+      "directory": "/home/aleks/fem-runs/verification/matrix-h8738juj/opencourant-t1-p8",
+      "execution": "PASS",
+      "numeric": "PASS",
+      "postprocessing": "NOT_RUN",
+      "values": {
+        "time": 0.01996,
+        "dt": 1.191e-06,
+        "energy_error_pct": -0.0,
+        "internal_energy": 0.004376,
+        "kinetic_translation": 0.00124,
+        "kinetic_rotation": 0.0001197,
+        "external_work": 0.005737,
+        "mass_error": 0.0
+      },
+      "parallel_evidence": [
+        "Threads=1 Ranks=8",
+        ".. STARTER RUNNING ON    1 THREAD",
+        "NUMBER OF HMPP PROCESSES     8",
+        "** SPMD COM. TIME **",
+        "MAXIMUM MEMORY PER PROCESSOR...............:       55 MB",
+        "MINIMUM MEMORY PER PROCESSOR...............:       54 MB",
+        "AVERAGE MEMORY PER PROCESSOR...............:       54 MB"
+      ],
+      "parallel_request_reported": "REVIEW_LOG",
+      "status": "PASS_NUMERIC"
+    },
+    {
+      "solver": "opencourant",
+      "threads": 2,
+      "ranks": 2,
+      "directory": "/home/aleks/fem-runs/verification/matrix-h8738juj/opencourant-t2-p2",
+      "execution": "PASS",
+      "numeric": "PASS",
+      "postprocessing": "NOT_RUN",
+      "values": {
+        "time": 0.01996,
+        "dt": 1.191e-06,
+        "energy_error_pct": -0.0,
+        "internal_energy": 0.004376,
+        "kinetic_translation": 0.00124,
+        "kinetic_rotation": 0.0001197,
+        "external_work": 0.005737,
+        "mass_error": 0.0
+      },
+      "parallel_evidence": [
+        "Threads=2 Ranks=2",
+        ".. STARTER RUNNING ON    2 THREADS",
+        "NUMBER OF HMPP PROCESSES     4",
+        "** SPMD COM. TIME **",
+        "MAXIMUM MEMORY PER PROCESSOR...............:       55 MB",
+        "MINIMUM MEMORY PER PROCESSOR...............:       55 MB",
+        "AVERAGE MEMORY PER PROCESSOR...............:       55 MB"
+      ],
+      "parallel_request_reported": "REVIEW_LOG",
+      "status": "PASS_NUMERIC"
+    },
+    {
+      "solver": "opencourant",
+      "threads": 2,
+      "ranks": 4,
+      "directory": "/home/aleks/fem-runs/verification/matrix-h8738juj/opencourant-t2-p4",
+      "execution": "PASS",
+      "numeric": "PASS",
+      "postprocessing": "NOT_RUN",
+      "values": {
+        "time": 0.01996,
+        "dt": 1.191e-06,
+        "energy_error_pct": -0.0,
+        "internal_energy": 0.004376,
+        "kinetic_translation": 0.00124,
+        "kinetic_rotation": 0.0001197,
+        "external_work": 0.005737,
+        "mass_error": 0.0
+      },
+      "parallel_evidence": [
+        "Threads=2 Ranks=4",
+        ".. STARTER RUNNING ON    2 THREADS",
+        "NUMBER OF HMPP PROCESSES     8",
+        "** SPMD COM. TIME **",
+        "MAXIMUM MEMORY PER PROCESSOR...............:       55 MB",
+        "MINIMUM MEMORY PER PROCESSOR...............:       54 MB",
+        "AVERAGE MEMORY PER PROCESSOR...............:       54 MB"
+      ],
+      "parallel_request_reported": "REVIEW_LOG",
+      "status": "PASS_NUMERIC"
+    },
+    {
+      "solver": "opencourant",
+      "threads": 4,
+      "ranks": 2,
+      "directory": "/home/aleks/fem-runs/verification/matrix-h8738juj/opencourant-t4-p2",
+      "execution": "PASS",
+      "numeric": "PASS",
+      "postprocessing": "NOT_RUN",
+      "values": {
+        "time": 0.01996,
+        "dt": 1.191e-06,
+        "energy_error_pct": -0.0,
+        "internal_energy": 0.004376,
+        "kinetic_translation": 0.00124,
+        "kinetic_rotation": 0.0001197,
+        "external_work": 0.005737,
+        "mass_error": 0.0
+      },
+      "parallel_evidence": [
+        "Threads=4 Ranks=2",
+        ".. STARTER RUNNING ON    4 THREADS",
+        "NUMBER OF HMPP PROCESSES     8",
+        "** SPMD COM. TIME **",
+        "MAXIMUM MEMORY PER PROCESSOR...............:       63 MB",
+        "MINIMUM MEMORY PER PROCESSOR...............:       62 MB",
+        "AVERAGE MEMORY PER PROCESSOR...............:       62 MB"
+      ],
+      "parallel_request_reported": "REVIEW_LOG",
+      "status": "PASS_NUMERIC"
+    }
+  ],
+  "images": {
+    "calculix": "sha256:cb7a2dfb40482a322f6ebc38750a2e03c9487933149c7385de0efdda86eef370",
+    "openradioss": "sha256:15c2c76f6380f3650cfd629ea5c7fdb75a5f9e7c2c3f2f4da73114f0974c97a5",
+    "opencourant": "sha256:26c0ef9bbcfe5e3bf390c1d8cb98529649e5727dcb96b9150025101054bc6100"
+  }
+}
